@@ -1,3 +1,6 @@
 {
-  "ZONE A": 300
+  "ZONE A": {
+    "qty": 40,
+    "seconds": 800
+  }
 }
