@@ -2,5 +2,17 @@
   "PICKZONE-SOAP": {
     "qty": 40,
     "seconds": 800
+  },
+  "PICKZONE-SNACKS": {
+    "qty": 30,
+    "seconds": 500
+  },
+  "PICKZONE-BOOKS": {
+    "qty": 40,
+    "seconds": 700
+  },
+  "PICKZONE-TOYS": {
+    "qty": 20,
+    "seconds": 600
   }
 }
