@@ -14,5 +14,9 @@
   "PICKZONE-TOYS": {
     "qty": 20,
     "seconds": 600
+  },
+  "JAYANTA": {
+    "qty": 20,
+    "seconds": 500
   }
 }
