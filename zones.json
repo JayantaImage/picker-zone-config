@@ -18,5 +18,13 @@
   "JAYANTA": {
     "qty": 20,
     "seconds": 500
+  },
+  "PICKZONE-TURBO ZONE": {
+    "qty": 20,
+    "seconds": 350
+  },
+  "H&B": {
+    "qty": 20,
+    "seconds": 350
   }
 }
